@@ -1,0 +1,55 @@
+#EXTM3U x-tvg-url="https://www.tdtchannels.com/epg/guide.xml"
+
+# ======== 📺 GENERALISTAS ========
+#EXTINF:-1 tvg-id="La1.es" tvg-name="La 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/95/Logo_TVE-1.svg" group-title="Generalistas",La 1
+https://rtve-live-hls1.akamaized.net/la1_main_dvr.m3u8
+#EXTINF:-1 tvg-id="La2.es" tvg-name="La 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f9/Logo_TVE-2.svg" group-title="Generalistas",La 2
+https://rtve-live-hls1.akamaized.net/la2_main_dvr.m3u8
+#EXTINF:-1 tvg-id="Antena3.es" tvg-name="Antena 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5c/Antena_3_logo.svg" group-title="Generalistas",Antena 3
+https://live.atresmedia.com/antena3.m3u8
+#EXTINF:-1 tvg-id="Cuatro.es" tvg-name="Cuatro" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6d/Cuatro_logo.svg" group-title="Generalistas",Cuatro
+https://mediatelecom.cuatro.stream.m3u8
+#EXTINF:-1 tvg-id="Telecinco.es" tvg-name="Telecinco" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2c/Telecinco_2020_logo.svg" group-title="Generalistas",Telecinco
+https://mediatelecom.telecinco.stream.m3u8
+#EXTINF:-1 tvg-id="LaSexta.es" tvg-name="La Sexta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/LaSexta_logo.svg" group-title="Generalistas",La Sexta
+https://live.atresmedia.com/lasexta.m3u8
+
+# ======== 📰 NOTICIAS ========
+#EXTINF:-1 tvg-id="24h.es" tvg-name="Canal 24h" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e8/24h_TVE.svg" group-title="Noticias",24h
+https://rtve-live-hls1.akamaized.net/24h_main_dvr.m3u8
+
+# ======== 🎭 ENTRETENIMIENTO ========
+#EXTINF:-1 tvg-id="Neox.es" tvg-name="Neox" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/77/Neox_logo.svg" group-title="Entretenimiento",Neox
+https://live.atresmedia.com/neox.m3u8
+#EXTINF:-1 tvg-id="Nova.es" tvg-name="Nova" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c4/Nova_logo.svg" group-title="Entretenimiento",Nova
+https://live.atresmedia.com/nova.m3u8
+#EXTINF:-1 tvg-id="Mega.es" tvg-name="Mega" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/Mega_logo.svg" group-title="Entretenimiento",Mega
+https://live.atresmedia.com/mega.m3u8
+#EXTINF:-1 tvg-id="FDF.es" tvg-name="FDF" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/FDF_logo.svg" group-title="Entretenimiento",FDF
+https://mediatelecom.fdf.stream.m3u8
+
+# ======== 👨‍👩‍👧 INFANTIL ========
+#EXTINF:-1 tvg-id="Clan.es" tvg-name="Clan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/Clan_TVE.svg" group-title="Infantil",Clan
+https://rtve-live-hls1.akamaized.net/clan_main_dvr.m3u8
+#EXTINF:-1 tvg-id="Boing.es" tvg-name="Boing" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Boing_logo.svg" group-title="Infantil",Boing
+https://mediatelecom.boing.stream.m3u8
+
+# ======== ⚽ DEPORTES ========
+#EXTINF:-1 tvg-id="Teledeporte.es" tvg-name="Teledeporte" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Teledeporte_logo.svg" group-title="Deportes",Teledeporte
+https://rtve-live-hls1.akamaized.net/tdp_main_dvr.m3u8
+#EXTINF:-1 tvg-id="Gol.es" tvg-name="GOL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/GOL_Play_logo.svg" group-title="Deportes",GOL Play
+https://cdn-golstream.mediaset.es/live/gol.m3u8
+
+# ======== 📡 AUTONÓMICOS ========
+#EXTINF:-1 tvg-id="TV3.cat" tvg-name="TV3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f4/TV3_logo.svg" group-title="Autonómicos",TV3
+https://directes-tv-cat.ccma.cat/live-origin/tv3-hls/master.m3u8
+#EXTINF:-1 tvg-id="CanalSur.es" tvg-name="Canal Sur" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Logo_Canal_Sur.svg" group-title="Autonómicos",Canal Sur
+https://cdnlive.shooowit.net/canalsurLive/ls/canalsur/main.m3u8
+#EXTINF:-1 tvg-id="Telemadrid.es" tvg-name="Telemadrid" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/78/Telemadrid_logo.svg" group-title="Autonómicos",Telemadrid
+https://tvalive.telemadrid.es/television/telemadrid/bitrate_3.m3u8
+#EXTINF:-1 tvg-id="ETB1.es" tvg-name="ETB 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/ETB1_logo.svg" group-title="Autonómicos",ETB 1
+https://multimedia.eitb.eus/live-content/etb1hd-hls/master.m3u8
+#EXTINF:-1 tvg-id="AragonTV.es" tvg-name="Aragón TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Arag%C3%B3n_TV_logo.svg" group-title="Autonómicos",Aragón TV
+https://cartv.streaming.aranova.es/hls/live/aragontv_canal1.m3u8
+#EXTINF:-1 tvg-id="TVG.es" tvg-name="TVG" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/TVG_logo.svg" group-title="Autonómicos",TVG
+https://amodino-crtvg.flumotion.com/playlist.m3u8
